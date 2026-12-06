@@ -90,7 +90,7 @@ PROGRAM :
 </section>
 
 <footer>
-  <p>&copy; 2026 Sharif Ahamed | Reg No: YOUR_REGISTER_NUMBER</p>
+  <p>&copy; 2026 MUKUND KM | Reg No: 26019264</p>
 </footer>
 
 </body>
